@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:"Microsoft YaHei","PingFang SC",sans-serif; }
+  .poster {
+    width: 1080px; height: 1440px; position: relative; overflow:hidden;
+    background: linear-gradient(160deg,#0f0c29 0%,#302b63 45%,#24243e 100%);
+    color:#fff; padding: 72px 70px;
+  }
+  .poster::before {
+    content:""; position:absolute; top:-180px; right:-180px; width:620px; height:620px;
+    background: radial-gradient(circle,rgba(255,105,180,.28),transparent 68%);
+  }
+  .poster::after {
+    content:""; position:absolute; bottom:-220px; left:-160px; width:700px; height:700px;
+    background: radial-gradient(circle,rgba(90,200,250,.22),transparent 68%);
+  }
+  .badge {
+    display:inline-block; font-size:24px; letter-spacing:3px; padding:12px 28px;
+    border:2px solid #ff69b4; border-radius:40px; color:#ffb6d9;
+    position:relative; z-index:2;
+  }
+  .title {
+    position:relative; z-index:2; margin-top:52px; font-size:104px; font-weight:900;
+    line-height:1.08; background:linear-gradient(90deg,#fff 10%,#ffb6d9 55%,#8be9fd 95%);
+    -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+  }
+  .subtitle {
+    position:relative; z-index:2; margin-top:28px; font-size:38px; color:#d8d4ff; font-weight:600;
+  }
+  .tags { position:relative; z-index:2; margin-top:34px; display:flex; flex-wrap:wrap; gap:14px; }
+  .tag {
+    font-size:24px; padding:10px 22px; border-radius:24px;
+    background:rgba(255,255,255,.10); border:1px solid rgba(255,255,255,.25); color:#ffe4f2;
+  }
+  .stats {
+    position:relative; z-index:2; margin-top:58px; display:flex; gap:18px;
+  }
+  .stat {
+    flex:1; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.18);
+    border-radius:22px; padding:28px 10px; text-align:center;
+  }
+  .stat .num { font-size:52px; font-weight:900; color:#8be9fd; }
+  .stat .lbl { font-size:22px; color:#c9c5f0; margin-top:8px; }
+  .features {
+    position:relative; z-index:2; margin-top:52px;
+  }
+  .feature {
+    font-size:29px; line-height:1.5; margin-bottom:18px; padding-left:44px; position:relative; color:#f0edff;
+  }
+  .feature::before {
+    content:"✓"; position:absolute; left:0; top:0; color:#ff69b4; font-weight:900; font-size:32px;
+  }
+  .footer {
+    position:absolute; bottom:60px; left:70px; right:70px; z-index:2;
+    border-top:2px solid rgba(255,255,255,.2); padding-top:30px;
+  }
+  .repo { font-size:30px; color:#8be9fd; font-weight:700; word-break:break-all; }
+  .cta { margin-top:16px; font-size:34px; color:#ffb6d9; font-weight:800; }
+  .star { position:absolute; right:70px; bottom:56px; font-size:92px; color:#ffd700; z-index:2; }
+</style>
+</head>
+<body>
+<div class="poster">
+  <div class="badge">开源项目 · 纯本地 · 隐私优先</div>
+  <div class="title">绘藏 NG<br>本地图库管家</div>
+  <div class="subtitle">AI 认角色 · 自动打标签 · 一键壁纸</div>
+  <div class="tags">
+    <span class="tag">原神 Genshin</span>
+    <span class="tag">崩坏星穹铁道</span>
+    <span class="tag">绝区零</span>
+    <span class="tag">明日方舟</span>
+    <span class="tag">wd3 标签</span>
+    <span class="tag">DINOv2</span>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="num">618</div><div class="lbl">角色可识别</div></div>
+    <div class="stat"><div class="num">2.2万</div><div class="lbl">图片已索引</div></div>
+    <div class="stat"><div class="num">27/s</div><div class="lbl">扫描速度</div></div>
+    <div class="stat"><div class="num">20×</div><div class="lbl">GPU 提速</div></div>
+  </div>
+  <div class="features">
+    <div class="feature">文件夹放好图 → 角色名 100% 准确，零训练</div>
+    <div class="feature">散图不瞎猜，认不出老实标「未识别」</div>
+    <div class="feature">重复图一键清理，回收站可还原</div>
+    <div class="feature">Pixiv / safebooru 在线搜图，中文直接搜</div>
+    <div class="feature">全部本地运行，一张图都不上传云端</div>
+  </div>
+  <div class="footer">
+    <div class="repo">github.com/bitexinyu/bitexinyu-portfolio</div>
+    <div class="cta">觉得有用？点个 ⭐ Star 支持一下！</div>
+  </div>
+  <div class="star">★</div>
+</div>
+</body>
+</html>

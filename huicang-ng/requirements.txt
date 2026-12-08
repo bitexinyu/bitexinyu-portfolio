@@ -1,0 +1,12 @@
+# 后端框架
+fastapi>=0.110
+uvicorn>=0.27
+python-multipart>=0.0.9
+
+# 图像与数值（原件 runtime 已自带，列出供独立部署时使用）
+Pillow>=10.0
+numpy>=1.24
+
+# AI 推理：复用原件已训练模型，需 torch(CUDA 可选) + onnxruntime
+# torch>=2.0            # 分类器 DINOv2 主干；原件 runtime 已有
+# onnxruntime>=1.16     # wd3 兜底；原件 runtime 已有

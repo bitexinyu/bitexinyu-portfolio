@@ -1,0 +1,7 @@
+Windows Registry Editor Version 5.00
+
+; 关闭 NVIDIA/Intel 的多平面叠加（MPO），修复「桌面全黑但图标能点、任务栏正常」的故障
+; 用法：双击本文件 -> 点是 -> 注销重新登录（或重启）
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\Dwm]
+"OverlayTestMode"=dword:00000005
